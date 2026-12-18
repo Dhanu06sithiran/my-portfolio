@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<div id="doors" aria-hidden="true"><div class="door l"></div><div class="door r"></div><div class="dname"><span>Dhanusha Sithiran</span></div></div>
+<div id="bar"></div>
+<nav><b id="logo"></b><div><a href="#about">About</a><a href="#work">Work</a><span><a href="#story">Journey</a><a href="#skills">Skills</a></span><a href="#contact">Contact</a></div></nav>
+
+<div id="r-hero"></div>
+
+<section id="about" class="two">
+  <div><div class="stack" id="stack"></div><p class="hand" style="text-align:center">tap the cards</p></div>
+  <div class="rv"><h2>About me</h2><p id="bio"></p><div class="stats" id="stats"></div></div>
+</section>
+
+<div id="r-work"></div>
+
+<section><h2 id="story">My journey</h2><div id="time"><svg><path id="ghost" opacity=".15"/><path id="road"/></svg><div id="dot"></div></div></section>
+
+<section id="skills"><h2>Things I’m <span class="good">good at<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12 Q27 0 51 12 T99 12 T147 12 T197 12"/></svg></span></h2>
+<div class="tools"><p class="hand">drag them around</p><button class="btn" id="mix">Shuffle</button></div><div id="board"></div></section>
+
+<div id="r-awards"></div>
+
+<div id="r-contact"></div>
+
+<script src="js/intro.js"></script>
+<script src="js/data.js"></script>
+<script src="vendor/react.production.min.js"></script>
+<script src="vendor/react-dom.production.min.js"></script>
+<script src="js/app.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
