@@ -12,7 +12,7 @@ function Hero(){
   h('div',{className:'stage'},
    vid!=='done'&&h('video',{className:'walkvid '+vid,src:'images/walk.mp4',autoPlay:true,muted:true,playsInline:true,onPlaying:()=>setVid('on'),onEnded:()=>setVid('done'),onError:()=>setVid('done')}),
    vid!=='on'&&h('div',{className:'hp'},h('img',{src:me.photo,alt:me.name})),
-   h('div',{className:'hb'},h('i'),h('b',null,'Software Engineering Intern'),h('small',null,'· Qubits'))));
+   h('div',{className:'hb'},h('i'),h('b',null,'Software Engineering Intern'),h('small',null,'· Qubitz'))));
 }
 
 const news=[['Miracle fruit cures everything overnight',0],['University publishes its new exam timetable',1],['Drinking salt water charges your phone',0],['City library extends weekend opening hours',1],['Secret app doubles your money in one hour',0],['Weather office issues heavy rain advisory',1]];
