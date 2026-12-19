@@ -8,7 +8,7 @@ function Hero(){
  return h('section',{className:'hero two'},
   h('div',{key:play,className:'hello',onClick:()=>setPlay(play+1),title:'Click to replay'},
    h('p',{className:'hand'},'Hello, I’m'),h('h1',null,h(Words,{text:me.name})),h('p',null,me.role),
-   h('a',{className:'btn',href:'#work'},'View my projects'),h('a',{className:'btn',href:me.resume},'Download resume')),
+   h('a',{className:'btn',href:'#work'},'View my projects'),h('a',{className:'btn',href:me.resume,download:'Dhanusha_Sithiran_CV.pdf'},'Download resume')),
   h('div',{className:'stage'},
    vid!=='done'&&h('video',{className:'walkvid '+vid,src:'images/walk.mp4',autoPlay:true,muted:true,playsInline:true,onPlaying:()=>setVid('on'),onEnded:()=>setVid('done'),onError:()=>setVid('done')}),
    vid!=='on'&&h('div',{className:'hp'},h('img',{src:me.photo,alt:me.name})),

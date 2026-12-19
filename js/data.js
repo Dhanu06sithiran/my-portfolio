@@ -1,6 +1,5 @@
-// ===== உங்கள் விவரங்களை இங்கே மட்டும் மாற்றுங்கள் =====
 const me={
- name:"Dhanusha Sithiran", photo:"images/photo.webp", resume:"resume.docx",
+ name:"Dhanusha Sithiran", photo:"images/photo.webp", resume:"Dhanusha_Sithiran_CV.pdf",
  role:"Software Engineering Intern at Qubits, building full-stack web applications with PHP, Laravel, JavaScript and MySQL.",
  bio:"I am a software engineering intern at Qubits and an HNDIT candidate from ATI Trincomalee who has completed the final examinations. I build full-stack web applications, with hands-on project experience in database design, REST APIs and AI/ML integration. I bring a problem-solving mindset, clear communication and teamwork, and I adapt and learn quickly.",
  stats:[[2,"Major projects"],[6,"Certificates"],[6,"Month internship"]],
@@ -10,4 +9,3 @@ const me={
  awards:[["Introduction to JavaScript","Sololearn, 30 November 2026","javascript"],["TypeScript for Beginners: Code in the AI Era","Sololearn, 9 November 2026","typescript"],["SQL Intermediate","Sololearn, 14 November 2026","sql-intermediate"],["Introduction to SQL","Sololearn, 14 November 2026","sql-intro"],["Claude Code in Action","Claude Academy, 3 December 2026","claude-code"],["Claude 101","Anthropic","claude-101"]],
  email:"dhanushasithiran06@gmail.com", github:"https://github.com/Dhanu06sithiran", linkedin:"https://www.linkedin.com/in/dhanusha-sithiran-8b40483a9/"
 };
-// =====================================================
