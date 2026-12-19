@@ -1,22 +1,22 @@
-# Personal Portfolio Website
+ Personal Portfolio Website
 
 A modern, interactive personal portfolio website designed to showcase professional skills, projects, educational qualifications, and contact information.
 
-## Overview
+Overview
 
 This portfolio website features a responsive design, interactive animations, 3D effects, and dedicated sections for presenting personal and professional information.
 
 The website can run directly in a web browser without requiring any installation. An optional Node.js server is also included.
 
-## Getting Started
+ Getting Started
 
-### Option 1: Run Without Node.js
+ Option 1: Run Without Node.js
 
 1. Extract the downloaded ZIP file.
 2. Open the project folder.
 3. Open `index.html` in your web browser.
 
-### Option 2: Run Using Node.js
+ Option 2: Run Using Node.js
 
 Make sure Node.js is installed on your system.
 
@@ -38,7 +38,7 @@ Open the following URL in your browser:
 http://localhost:3000
 ```
 
-## Customization Guide
+ Customization Guide
 
 You can customize the portfolio using the following files:
 
@@ -49,11 +49,11 @@ You can customize the portfolio using the following files:
 | `css/style.css` | Customize website styles and design |
 | `index.html` | Modify the main HTML structure |
 
-### Resume Configuration
+ Resume Configuration
 
 Place your resume file in `.docx` format in the same directory as `index.html`.
 
-## Interactive Features
+ Interactive Features
 
 The website includes:
 
@@ -67,7 +67,7 @@ The website includes:
 - Contact section
 - Video-based animations
 
-## React Components
+ React Components
 
 The following sections are implemented using React in `js/app.js`:
 
@@ -78,11 +78,11 @@ The following sections are implemented using React in `js/app.js`:
 
 No additional installation is required to run the website.
 
-## Optional Media Assets
+ Optional Media Assets
 
 For additional animations and visual effects, you can add the following assets to the `images/` directory.
 
-### Pose Images
+ Pose Images
 
 | Filename | Purpose |
 |---|---|
@@ -93,26 +93,26 @@ For additional animations and visual effects, you can add the following assets t
 | `problem.png` | Problem-solving card |
 | `learner.png` | Continuous-learning card |
 
-### Animation Video
+ Animation Video
 
 | Filename | Purpose |
 |---|---|
 | `walk.mp4` | Plays a walking animation once when the page loads |
 
-## Version 5 Updates
+ Version 5 Updates
 
 The latest version includes the following improvements:
 
-### About Section
+ About Section
 - Added `developer.jpeg`, `problem.jpeg`, and `learner.jpeg`.
 - Updated About cards to display the original images without overlays.
 
-### Contact Section
+ Contact Section
 - Added `contact.mp4`.
 - Introduced a waving-hand animation video.
 - Video plays automatically when the Contact section becomes visible while scrolling.
 
-## Technologies Used
+ Technologies Used
 
 - HTML5
 - CSS3
@@ -120,12 +120,12 @@ The latest version includes the following improvements:
 - React.js
 - Node.js (Optional)
 
-## Installation Requirements
+ Installation Requirements
 
 No installation is required when opening `index.html` directly in a browser.
 
 Node.js is only required if you want to run the optional local server.
 
-## License
+ License
 
 This project is intended for personal portfolio and professional showcase purposes.
